@@ -2,7 +2,7 @@
 
 > Daniel Julian
 
-Columbia, MO \| 573-864-7921 \|
+Columbia, MO \| 573-864-9263 \|
 [[Danielthejulian@gmail.com]{.underline}](mailto:Danielthejulian@gmail.com)
 
 Software Engineer with over 10 years of experience designing and
